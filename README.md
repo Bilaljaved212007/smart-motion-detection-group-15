@@ -33,8 +33,8 @@ Human activity recognition from smartphone sensors (accelerometer, gyroscope and
 
 ## Repository contents
 
-- `Smart_Motion_Detection_Group15.ipynb` – the full notebook (sections 1–5)
-- `graphs/` – charts and confusion matrices used in the presentation
+- `smart-motion-detection-group-15.ipynb` – the full notebook (sections 1–5)
+- `.png` files – charts and confusion matrices used in the presentation
 
 ## Data
 
